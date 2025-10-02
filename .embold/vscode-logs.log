@@ -1,0 +1,146 @@
+2025-09-14 17:08:11 info: Congratulations, your extension "Embold" is now active!
+2025-09-14 17:08:11 info: ************* init ****************
+2025-09-14 17:08:11 info: tempDirectory : c:\Users\Keshav Mandal\.vscode\extensions\embold-vscode.embold-0.3.1\temp
+2025-09-14 17:08:14 info: Extraction complete for source: c:\Users\Keshav Mandal\.vscode\extensions\embold-vscode.embold-0.3.1\resources\embold-scanner-archive.zip, destination: c:\Users\Keshav Mandal\.vscode\extensions\embold-vscode.embold-0.3.1\temp
+2025-09-14 17:08:14 info: Extension installed on machine OS : win32
+2025-09-14 17:08:14 info: Fetched the issues from DB
+2025-09-14 17:08:14 info: Java version installed on machine : 
+openjdk version "21.0.6" 2025-01-21 LTS
+OpenJDK Runtime Environment Temurin-21.0.6+7 (build 21.0.6+7-LTS)
+OpenJDK 64-Bit Server VM Temurin-21.0.6+7 (build 21.0.6+7-LTS, mixed mode, sharing)
+
+2025-09-14 17:08:14 info: Java installed on machine.
+2025-09-14 17:08:17 info: Embold extension version response:{"hasSupport":false,"version":"0.2.1","changeNotes":"<div> <p>Release Date: 30 Apr, 2025 <br><span>Bug fixes and improvements.</span></p> </div>"}
+2025-09-14 17:08:17 info: Current installed embold extension version : 0.3.1
+2025-09-14 17:08:17 info: Latest embold extension version on marketplace : 0.2.1
+2025-09-14 17:08:17 info: Current extension version: 0.3.1
+2025-09-14 17:08:17 info: Stored extension version: 0.3.1
+2025-09-14 17:08:17 info: No new installation or upgrade detected. Skipping plugin activation tracking.
+2025-09-30 06:06:31 info: Congratulations, your extension "Embold" is now active!
+2025-09-30 06:06:31 info: ************* init ****************
+2025-09-30 06:06:31 info: tempDirectory : c:\Users\Keshav Mandal\.vscode\extensions\embold-vscode.embold-0.3.1\temp
+2025-09-30 06:06:57 info: Extraction complete for source: c:\Users\Keshav Mandal\.vscode\extensions\embold-vscode.embold-0.3.1\resources\embold-scanner-archive.zip, destination: c:\Users\Keshav Mandal\.vscode\extensions\embold-vscode.embold-0.3.1\temp
+2025-09-30 06:06:57 info: Extension installed on machine OS : win32
+2025-09-30 06:06:57 info: Fetched the issues from DB
+2025-09-30 06:06:57 info: Java version installed on machine : 
+java version "24.0.2" 2025-07-15
+Java(TM) SE Runtime Environment (build 24.0.2+12-54)
+Java HotSpot(TM) 64-Bit Server VM (build 24.0.2+12-54, mixed mode, sharing)
+
+2025-09-30 06:06:57 info: Java installed on machine.
+2025-09-30 20:47:06 info: Congratulations, your extension "Embold" is now active!
+2025-09-30 20:47:06 info: ************* init ****************
+2025-09-30 20:47:06 info: tempDirectory : c:\Users\Keshav Mandal\.vscode\extensions\embold-vscode.embold-0.3.1\temp
+2025-09-30 20:47:23 info: Extraction complete for source: c:\Users\Keshav Mandal\.vscode\extensions\embold-vscode.embold-0.3.1\resources\embold-scanner-archive.zip, destination: c:\Users\Keshav Mandal\.vscode\extensions\embold-vscode.embold-0.3.1\temp
+2025-09-30 20:47:23 info: Extension installed on machine OS : win32
+2025-09-30 20:47:23 info: Fetched the issues from DB
+2025-09-30 20:47:23 info: Java version installed on machine : 
+java version "24.0.2" 2025-07-15
+Java(TM) SE Runtime Environment (build 24.0.2+12-54)
+Java HotSpot(TM) 64-Bit Server VM (build 24.0.2+12-54, mixed mode, sharing)
+
+2025-09-30 20:47:23 info: Java installed on machine.
+2025-09-30 20:47:23 info: Embold extension version response:{"hasSupport":false,"version":"0.2.1","changeNotes":"<div> <p>Release Date: 30 Apr, 2025 <br><span>Bug fixes and improvements.</span></p> </div>"}
+2025-09-30 20:47:23 info: Current installed embold extension version : 0.3.1
+2025-09-30 20:47:23 info: Latest embold extension version on marketplace : 0.2.1
+2025-09-30 20:47:23 info: Current extension version: 0.3.1
+2025-09-30 20:47:23 info: Stored extension version: 0.3.1
+2025-09-30 20:47:23 info: No new installation or upgrade detected. Skipping plugin activation tracking.
+2025-09-30 20:47:52 info: Row(s) deleted
+2025-09-30 20:47:52 info: Row(s) deleted
+2025-09-30 20:47:52 info: Row(s) deleted
+2025-09-30 20:47:54 info: Row(s) deleted
+2025-09-30 20:47:54 info: Row(s) deleted
+2025-09-30 20:47:54 info: Row(s) deleted
+2025-09-30 21:58:28 info: Congratulations, your extension "Embold" is now active!
+2025-09-30 21:58:28 info: ************* init ****************
+2025-09-30 21:58:28 info: tempDirectory : c:\Users\Keshav Mandal\.vscode\extensions\embold-vscode.embold-0.3.1\temp
+2025-09-30 21:58:39 info: Extraction complete for source: c:\Users\Keshav Mandal\.vscode\extensions\embold-vscode.embold-0.3.1\resources\embold-scanner-archive.zip, destination: c:\Users\Keshav Mandal\.vscode\extensions\embold-vscode.embold-0.3.1\temp
+2025-09-30 21:58:39 info: Extension installed on machine OS : win32
+2025-09-30 21:58:39 info: Fetched the issues from DB
+2025-09-30 21:58:39 info: Java version installed on machine : 
+java version "24.0.2" 2025-07-15
+Java(TM) SE Runtime Environment (build 24.0.2+12-54)
+Java HotSpot(TM) 64-Bit Server VM (build 24.0.2+12-54, mixed mode, sharing)
+
+2025-09-30 21:58:39 info: Java installed on machine.
+2025-09-30 21:58:39 info: Embold extension version response:{"hasSupport":false,"version":"0.2.1","changeNotes":"<div> <p>Release Date: 30 Apr, 2025 <br><span>Bug fixes and improvements.</span></p> </div>"}
+2025-09-30 21:58:39 info: Current installed embold extension version : 0.3.1
+2025-09-30 21:58:39 info: Latest embold extension version on marketplace : 0.2.1
+2025-09-30 21:58:39 info: Current extension version: 0.3.1
+2025-09-30 21:58:39 info: Stored extension version: 0.3.1
+2025-09-30 21:58:39 info: No new installation or upgrade detected. Skipping plugin activation tracking.
+2025-10-01 16:40:55 info: Congratulations, your extension "Embold" is now active!
+2025-10-01 16:40:55 info: ************* init ****************
+2025-10-01 16:40:55 info: tempDirectory : c:\Users\Keshav Mandal\.vscode\extensions\embold-vscode.embold-0.3.1\temp
+2025-10-01 18:56:47 info: Congratulations, your extension "Embold" is now active!
+2025-10-01 18:56:47 info: ************* init ****************
+2025-10-01 18:56:47 info: tempDirectory : c:\Users\Keshav Mandal\.vscode\extensions\embold-vscode.embold-0.3.1\temp
+2025-10-01 18:56:51 info: Row(s) deleted
+2025-10-01 18:56:57 info: Extraction complete for source: c:\Users\Keshav Mandal\.vscode\extensions\embold-vscode.embold-0.3.1\resources\embold-scanner-archive.zip, destination: c:\Users\Keshav Mandal\.vscode\extensions\embold-vscode.embold-0.3.1\temp
+2025-10-01 18:56:57 info: Extension installed on machine OS : win32
+2025-10-01 18:56:57 info: Fetched the issues from DB
+2025-10-01 18:56:57 info: Java version installed on machine : 
+java version "24.0.2" 2025-07-15
+Java(TM) SE Runtime Environment (build 24.0.2+12-54)
+Java HotSpot(TM) 64-Bit Server VM (build 24.0.2+12-54, mixed mode, sharing)
+
+2025-10-01 18:56:57 info: Java installed on machine.
+2025-10-01 18:56:57 info: Embold extension version response:{"hasSupport":false,"version":"0.2.1","changeNotes":"<div> <p>Release Date: 30 Apr, 2025 <br><span>Bug fixes and improvements.</span></p> </div>"}
+2025-10-01 18:56:57 info: Current installed embold extension version : 0.3.1
+2025-10-01 18:56:57 info: Latest embold extension version on marketplace : 0.2.1
+2025-10-01 18:56:57 info: Current extension version: 0.3.1
+2025-10-01 18:56:57 info: Stored extension version: 0.3.1
+2025-10-01 18:56:57 info: No new installation or upgrade detected. Skipping plugin activation tracking.
+2025-10-01 19:03:08 info: Row(s) deleted
+2025-10-01 19:04:00 info: Row(s) deleted
+2025-10-01 19:04:11 info: Row(s) deleted
+2025-10-01 19:04:17 info: Row(s) deleted
+2025-10-01 19:04:22 info: Row(s) deleted
+2025-10-01 19:36:21 info: Row(s) deleted
+2025-10-01 19:36:24 info: Row(s) deleted
+2025-10-01 20:14:29 info: Row(s) deleted
+2025-10-01 20:14:49 info: Row(s) deleted
+2025-10-01 20:19:04 info: Row(s) deleted
+2025-10-02 07:38:55 info: Congratulations, your extension "Embold" is now active!
+2025-10-02 07:38:55 info: ************* init ****************
+2025-10-02 07:38:55 info: tempDirectory : c:\Users\Keshav Mandal\.vscode\extensions\embold-vscode.embold-0.3.1\temp
+2025-10-02 07:39:05 info: Extraction complete for source: c:\Users\Keshav Mandal\.vscode\extensions\embold-vscode.embold-0.3.1\resources\embold-scanner-archive.zip, destination: c:\Users\Keshav Mandal\.vscode\extensions\embold-vscode.embold-0.3.1\temp
+2025-10-02 07:39:05 info: Extension installed on machine OS : win32
+2025-10-02 07:39:06 info: Fetched the issues from DB
+2025-10-02 07:39:06 info: Java version installed on machine : 
+java version "24.0.2" 2025-07-15
+Java(TM) SE Runtime Environment (build 24.0.2+12-54)
+Java HotSpot(TM) 64-Bit Server VM (build 24.0.2+12-54, mixed mode, sharing)
+
+2025-10-02 07:39:06 info: Java installed on machine.
+2025-10-02 07:39:06 info: Embold extension version response:{"hasSupport":false,"version":"0.2.1","changeNotes":"<div> <p>Release Date: 30 Apr, 2025 <br><span>Bug fixes and improvements.</span></p> </div>"}
+2025-10-02 07:39:06 info: Current installed embold extension version : 0.3.1
+2025-10-02 07:39:06 info: Latest embold extension version on marketplace : 0.2.1
+2025-10-02 07:39:06 info: Current extension version: 0.3.1
+2025-10-02 07:39:06 info: Stored extension version: 0.3.1
+2025-10-02 07:39:06 info: No new installation or upgrade detected. Skipping plugin activation tracking.
+2025-10-02 08:25:33 info: Row(s) deleted
+2025-10-02 08:25:35 info: Row(s) deleted
+2025-10-02 08:55:39 info: Row(s) deleted
+2025-10-02 08:55:49 info: Row(s) deleted
+2025-10-02 08:56:54 info: Embold Url: [object Promise]
+2025-10-02 08:56:54 info: AI server url: 
+2025-10-02 08:56:54 info: language: java
+2025-10-02 08:56:54 error: One of the following is not provided : Embold URL/Embold Token/ AI Server URL
+2025-10-02 08:56:54 info: showAiFeaturepopup is called
+2025-10-02 11:40:33 info: Row(s) deleted
+2025-10-02 11:49:42 info: Row(s) deleted
+2025-10-02 11:49:56 info: Row(s) deleted
+2025-10-02 11:50:15 info: Row(s) deleted
+2025-10-02 12:31:29 info: Row(s) deleted
+2025-10-02 12:31:48 info: Row(s) deleted
+2025-10-02 12:32:30 info: Row(s) deleted
+2025-10-02 12:32:43 info: Row(s) deleted
+2025-10-02 12:32:49 info: Row(s) deleted
+2025-10-02 12:32:50 info: Row(s) deleted
+2025-10-02 12:32:50 info: Row(s) deleted
+2025-10-02 12:32:51 info: Row(s) deleted
+2025-10-02 12:32:52 info: Row(s) deleted
+2025-10-02 12:32:52 info: Row(s) deleted
+2025-10-02 12:32:52 info: Row(s) deleted
